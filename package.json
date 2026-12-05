@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "license": "GPL-2.0-or-later",
   "devDependencies": {
-    "@wordpress/scripts": "^36.0.0",
-    "@wordpress/icons": "^17.0.0",
+    "@wordpress/scripts": "^37.3.0",
+    "@wordpress/icons": "^21.1.0",
     "dir-archiver": "^4.0.0"
   },
   "scripts": {
